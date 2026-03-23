@@ -1,0 +1,19 @@
+# Local toolchains and SDKs
+.deps/
+.tmp/
+
+# Generated bindings and shader binaries
+src/generated/java/
+src/main/resources/shaders/*.spv
+
+# Build output and runtime artifacts
+target/
+artifacts/
+hs_err_pid*
+
+# macOS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.swp
